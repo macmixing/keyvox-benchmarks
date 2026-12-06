@@ -1,0 +1,3 @@
+swipes: 13181  context: on  wall: 11 s
+  context weight 0.700: top1 97.64%  top3 98.72%  top10 98.73%
+  decode ms p50 5.51  p95 12.08  max 44.15

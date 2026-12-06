@@ -1,0 +1,2 @@
+swipes: 12461  context: on  wall: 10 s
+  context weight 0.700: top1 85.03%  top3 92.93%  top10 96.06%
