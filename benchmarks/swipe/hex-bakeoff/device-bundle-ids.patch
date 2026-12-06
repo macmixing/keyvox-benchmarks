@@ -1,0 +1,98 @@
+diff --git a/ios/HEXKeyboard/HEXKeyboard.entitlements b/ios/HEXKeyboard/HEXKeyboard.entitlements
+--- a/ios/HEXKeyboard/HEXKeyboard.entitlements
++++ b/ios/HEXKeyboard/HEXKeyboard.entitlements
+@@ -4,7 +4,7 @@
+ <dict>
+ 	<key>com.apple.security.application-groups</key>
+ 	<array>
+-		<string>group.anomaly.hex.mobile</string>
++		<string>group.org.keyvox.bench.hexmobile</string>
+ 	</array>
+ </dict>
+ </plist>
+diff --git a/ios/HEXMobile/HEXMobile.entitlements b/ios/HEXMobile/HEXMobile.entitlements
+--- a/ios/HEXMobile/HEXMobile.entitlements
++++ b/ios/HEXMobile/HEXMobile.entitlements
+@@ -4,7 +4,7 @@
+ <dict>
+ 	<key>com.apple.security.application-groups</key>
+ 	<array>
+-		<string>group.anomaly.hex.mobile</string>
++		<string>group.org.keyvox.bench.hexmobile</string>
+ 	</array>
+ </dict>
+ </plist>
+diff --git a/ios/HEXMobile/Info.plist b/ios/HEXMobile/Info.plist
+--- a/ios/HEXMobile/Info.plist
++++ b/ios/HEXMobile/Info.plist
+@@ -2,6 +2,8 @@
+ <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+ <plist version="1.0">
+ <dict>
++	<key>BellhopReportKey</key>
++	<string>$(BELLHOP_REPORT_KEY)</string>
+ 	<key>CADisableMinimumFrameDurationOnPhone</key>
+ 	<true/>
+ 	<key>CFBundleDevelopmentRegion</key>
+diff --git a/ios/HEXMobile/KeyboardSetup.swift b/ios/HEXMobile/KeyboardSetup.swift
+--- a/ios/HEXMobile/KeyboardSetup.swift
++++ b/ios/HEXMobile/KeyboardSetup.swift
+@@ -7,7 +7,7 @@ import UIKit
+ @MainActor
+ @Observable
+ final class KeyboardSetupMonitor {
+-    static let keyboardBundleID = "anomaly.hex.mobile.keyboard"
++    static let keyboardBundleID = "org.keyvox.bench.hexmobile.keyboard"
+ 
+     private let bridge: KeyboardBridge
+     private let observers = NotificationObservers()
+diff --git a/ios/HEXShared/KeyboardBridge.swift b/ios/HEXShared/KeyboardBridge.swift
+--- a/ios/HEXShared/KeyboardBridge.swift
++++ b/ios/HEXShared/KeyboardBridge.swift
+@@ -491,7 +491,7 @@ nonisolated enum KeyboardFullAccess: Equatable, Sendable {
+ 
+ @MainActor
+ struct KeyboardBridge {
+-    nonisolated static let appGroup = "group.anomaly.hex.mobile"
++    nonisolated static let appGroup = "group.org.keyvox.bench.hexmobile"
+     /// Posted by the keyboard each time it reports Full Access (`recordFullAccess`).
+     nonisolated static let fullAccessDarwinNotification = "anomaly.hex.mobile.keyboard.fullAccess"
+     /// The keyboard's Darwin notification, forwarded on the main thread once
+diff --git a/ios/project.yml b/ios/project.yml
+--- a/ios/project.yml
++++ b/ios/project.yml
+@@ -97,7 +97,7 @@ targets:
+         TARGETED_DEVICE_FAMILY: "1"
+         OTHER_LDFLAGS: $(inherited) -weak_framework FoundationModels
+         OTHER_SWIFT_FLAGS: $(inherited) -Xfrontend -disable-autolink-framework -Xfrontend FoundationModels
+-        PRODUCT_BUNDLE_IDENTIFIER: anomaly.hex.mobile
++        PRODUCT_BUNDLE_IDENTIFIER: org.keyvox.bench.hexmobile
+         PRODUCT_NAME: HEX
+     scheme:
+       gatherCoverageData: false
+@@ -141,7 +141,7 @@ targets:
+         GENERATE_INFOPLIST_FILE: NO
+         MARKETING_VERSION: 9.0.0
+         TARGETED_DEVICE_FAMILY: "1"
+-        PRODUCT_BUNDLE_IDENTIFIER: anomaly.hex.mobile.keyboard
++        PRODUCT_BUNDLE_IDENTIFIER: org.keyvox.bench.hexmobile.keyboard
+         PRODUCT_NAME: HEXKeyboard
+         SKIP_INSTALL: YES
+   HEXWidgets:
+@@ -167,7 +167,7 @@ targets:
+         GENERATE_INFOPLIST_FILE: NO
+         MARKETING_VERSION: 9.0.0
+         TARGETED_DEVICE_FAMILY: "1"
+-        PRODUCT_BUNDLE_IDENTIFIER: anomaly.hex.mobile.widgets
++        PRODUCT_BUNDLE_IDENTIFIER: org.keyvox.bench.hexmobile.widgets
+         PRODUCT_NAME: HEXWidgets
+         SKIP_INSTALL: YES
+   HEXMobileTests:
+@@ -192,5 +192,5 @@ targets:
+         BUNDLE_LOADER: $(TEST_HOST)
+         CODE_SIGN_STYLE: Automatic
+         GENERATE_INFOPLIST_FILE: YES
+-        PRODUCT_BUNDLE_IDENTIFIER: anomaly.hex.mobile.tests
++        PRODUCT_BUNDLE_IDENTIFIER: org.keyvox.bench.hexmobile.tests
+         TEST_HOST: $(BUILT_PRODUCTS_DIR)/HEX.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HEX
+\ No newline at end of file

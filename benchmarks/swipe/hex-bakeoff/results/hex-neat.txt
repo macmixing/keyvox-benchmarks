@@ -1,0 +1,7 @@
+Hex SwipeDecoder  swipes: 13181  context: on  wall: 3 s
+  top1 97.15%  top3 97.87%  top10 97.88%
+  one-letter words: 0, of them no reading: 0
+  without one-letter words (13181 swipes): top1 97.15%  top3 97.87%  top10 97.88%
+  no reading: 4  word not in Hex's model: 720
+  first canvas (390.0, 162.0) pitch (39.0, 54.00000000000003) q (19.5, 27.000000000000004) w (58.5, 27.000000000000004) a (39.1822429906542, 81.0)
+  decode ms p50 1.32  p95 4.30  max 34.88

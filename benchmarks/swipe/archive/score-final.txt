@@ -1,0 +1,75 @@
+apple: 20000 swipes, 308 sessions
+  top-1 (letters-only, primary) 86.05%  [84.99, 87.12]  (17210)
+  top-1 (Run 1 rule)            85.04%  (17008)
+  clean subset (19341)        87.01%  [86.04, 88.02]
+  without targets to/and (19116) 85.61%  [84.50, 86.71]
+  empty bar after the swipe: 511 swipes, top-1 on them 78.28%, typed nothing 61
+  target in bar when not typed  1331 -> top-1 or bar 92.70%
+  averaged over 6286 distinct targets: 74.22%  [73.22, 75.20] (bootstrap over targets)
+gboard: 20000 swipes, 308 sessions
+  top-1 (letters-only, primary) 83.90%  [82.77, 85.08]  (16780)
+  top-1 (Run 1 rule)            82.81%  (16563)
+  clean subset (19341)        84.88%  [83.81, 85.97]
+  without targets to/and (19116) 83.36%  [82.21, 84.52]
+  empty bar after the swipe: 996 swipes, top-1 on them 89.16%, typed nothing 1
+  target in bar when not typed  1676 -> top-1 or bar 92.28%
+  averaged over 6286 distinct targets: 72.39%  [71.40, 73.46] (bootstrap over targets)
+keyvox: 20000 swipes, 308 sessions
+  top-1 (letters-only, primary) 90.14%  [89.39, 90.91]  (18029)
+  top-1 (Run 1 rule)            88.88%  (17775)
+  clean subset (19341)        91.00%  [90.29, 91.71]
+  without targets to/and (19116) 89.84%  [89.07, 90.63]
+  empty bar after the swipe: 70 swipes, top-1 on them 0.00%, typed nothing 66
+  target in bar when not typed  309 -> top-1 or bar 91.69%
+  averaged over 6286 distinct targets: 80.61%  [79.67, 81.52] (bootstrap over targets)
+hex: 20000 swipes, 308 sessions
+  top-1 (letters-only, primary) 83.27%  [81.66, 84.87]  (16654)
+  top-1 (Run 1 rule)            82.81%  (16561)
+  clean subset (19341)        84.73%  [83.29, 86.17]
+  without targets to/and (19116) 82.81%  [81.24, 84.48]
+  empty bar after the swipe: 9 swipes, top-1 on them 0.00%, typed nothing 9
+  target in bar when not typed  1383 -> top-1 or bar 90.19%
+  averaged over 6286 distinct targets: 72.98%  [72.01, 73.99] (bootstrap over targets)
+paired apple - gboard on 20000 common swipes: +2.15 points [+1.40, +2.84]; only apple right 1412, only gboard right 982; McNemar p=1.48e-18; sessions 308
+paired apple - keyvox on 20000 common swipes: -4.09 points [-4.77, -3.45]; only apple right 447, only keyvox right 1266; McNemar p=1.68e-90; sessions 308
+paired apple - hex on 20000 common swipes: +2.78 points [+1.96, +3.59]; only apple right 1473, only hex right 917; McNemar p=3.98e-30; sessions 308
+paired gboard - keyvox on 20000 common swipes: -6.25 points [-6.96, -5.55]; only gboard right 511, only keyvox right 1760; McNemar p=9.47e-160; sessions 308
+paired gboard - hex on 20000 common swipes: +0.63 points [-0.23, +1.43]; only gboard right 1263, only hex right 1137; McNemar p=0.0107; sessions 308
+paired keyvox - hex on 20000 common swipes: +6.88 points [+5.82, +7.96]; only keyvox right 1782, only hex right 407; McNemar p=2.37e-204; sessions 308
+paired apple - gboard without targets to/and, 19116 swipes: +2.24 points [+1.46, +2.99]; McNemar p=8.94e-19
+paired apple - keyvox without targets to/and, 19116 swipes: -4.23 points [-4.97, -3.48]; McNemar p=5.45e-90
+paired apple - hex without targets to/and, 19116 swipes: +2.80 points [+1.97, +3.63]; McNemar p=1.48e-28
+paired gboard - keyvox without targets to/and, 19116 swipes: -6.47 points [-7.18, -5.78]; McNemar p=1.65e-159
+paired gboard - hex without targets to/and, 19116 swipes: +0.55 points [-0.32, +1.40]; McNemar p=0.0303
+paired keyvox - hex without targets to/and, 19116 swipes: +7.03 points [+5.90, +8.09]; McNemar p=2.57e-199
+30 most frequent targets, top-1 per keyboard:
+  the         1603  apple  98.6%  gboard  91.3%  keyvox  99.2%  hex  97.7%
+  of           647  apple  85.3%  gboard  84.2%  keyvox  89.0%  hex  87.5%
+  and          509  apple  96.3%  gboard  96.3%  keyvox  98.6%  hex  95.3%
+  is           451  apple  88.2%  gboard  95.1%  keyvox  91.4%  hex  87.8%
+  in           444  apple  97.7%  gboard  95.5%  keyvox  98.4%  hex  97.1%
+  to           375  apple  94.7%  gboard  94.4%  keyvox  94.4%  hex  90.4%
+  was          333  apple  95.2%  gboard  96.7%  keyvox  98.2%  hex  85.6%
+  he           216  apple  96.3%  gboard  92.6%  keyvox  94.0%  hex  93.1%
+  it           190  apple  96.8%  gboard  86.3%  keyvox  96.3%  hex  88.9%
+  for          165  apple  93.9%  gboard  83.6%  keyvox  94.5%  hex  82.4%
+  are          163  apple  96.9%  gboard  93.9%  keyvox  96.9%  hex  74.8%
+  his          154  apple  87.0%  gboard  92.9%  keyvox  96.1%  hex  94.8%
+  by           146  apple  97.9%  gboard  96.6%  keyvox  99.3%  hex  95.9%
+  as           142  apple  92.3%  gboard  92.3%  keyvox  84.5%  hex  72.5%
+  also         137  apple  96.4%  gboard  91.2%  keyvox  97.8%  hex  89.8%
+  with         126  apple  97.6%  gboard  97.6%  keyvox  97.6%  hex  86.5%
+  this         125  apple  97.6%  gboard  95.2%  keyvox  97.6%  hex  91.2%
+  on           124  apple  87.9%  gboard  91.1%  keyvox  92.7%  hex  84.7%
+  from          93  apple  97.8%  gboard  95.7%  keyvox 100.0%  hex  94.6%
+  were          91  apple  92.3%  gboard  89.0%  keyvox  97.8%  hex  82.4%
+  at            85  apple  92.9%  gboard  91.8%  keyvox  94.1%  hex  89.4%
+  has           82  apple  84.1%  gboard  65.9%  keyvox  80.5%  hex  61.0%
+  an            75  apple  97.3%  gboard  92.0%  keyvox 100.0%  hex  96.0%
+  its           72  apple  77.8%  gboard  88.9%  keyvox  95.8%  hex  84.7%
+  that          70  apple 100.0%  gboard  98.6%  keyvox  97.1%  hex  98.6%
+  have          67  apple  91.0%  gboard  97.0%  keyvox  86.6%  hex  86.6%
+  be            64  apple  96.9%  gboard  87.5%  keyvox  92.2%  hex  93.8%
+  not           61  apple  90.2%  gboard  85.2%  keyvox  88.5%  hex  78.7%
+  been          54  apple  96.3%  gboard  90.7%  keyvox  94.4%  hex  87.0%
+  she           54  apple  98.1%  gboard  98.1%  keyvox 100.0%  hex  94.4%

@@ -1,0 +1,2 @@
+# Optional dependency for screenshot calibration.
+Pillow==13.0.0
