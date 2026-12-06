@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+xcuserdata/
+*.xcresult/
+.build/
+.swiftpm/
+.env
+.env.*
+benchmarks/*/work/
+*.local.env
